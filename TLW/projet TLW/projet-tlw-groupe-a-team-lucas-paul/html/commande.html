@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+    <html lang="fr">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>Toys !</title>
+        <link rel="stylesheet" href="../css/style.css">
+        <link rel="stylesheet" href="../css/normalize.css">
+        <link rel="icon" type="image/jpg" sizes="16x16" href="../image/logoAccueil.jpg">
+        <script src="../js/jQuerry.js"></script>
+        <script src="../js/script.js"></script>
+        <script src="../js/connexion.js"></script>
+        <script src="../js/commande.js"></script>
+    </head>
+
+    <body>
+        <header>
+            <div class="navBarHolder">
+
+            </div>
+        </header>
+
+        <div id="commande-container">
+            <div id="formulaireCommande">
+                <div id="adresseLivraison-container">
+                    <form id="commandForm" onsubmit="return false">
+    
+                        <div class="formulaire2">
+                            <select id="adresseLivraison-select" name="adresse">
+                                <option>--Choisissez une adresse--</option>
+                            </select>
+                            <br>
+                            <b>Nom :</b> 
+                            <input type="text" placeholder="Nom" name="lastname" id="NomCommande" required> 
+                            <b>Prénom :</b> 
+                            <input type="text" placeholder="Prénom" name="firstname" id="PrenomCommande" required> 
+                            <b>Adresse email :</b> 
+                            <input type="text" placeholder="Email" name="emailadress" id="EmailCommande" required> 
+                            <b>Numéro de téléphone :</b> 
+                            <input type="text" placeholder="Téléphone" name="phonenumber" id="TelephoneCommande" required> 
+                            <b>Adresse :</b> 
+                            <input type="text" placeholder="Adresse" name="adress" id="AdresseCommande" required> 
+                            <b>Complement d'adresse :</b> 
+                            <input type="text" placeholder="Complement d'adresse" name="complement-adress" id="CdAdresseCommande"> 
+                            <b>Code Postal :</b> 
+                            <input type="text" placeholder="Code Postal" name="codepostal" id="CodePostalCommande" required> 
+                            <b>Ville :</b> 
+                            <input type="text" placeholder="Ville" name="ville" id="VilleCommande" required> 
+                            <b>Pays :</b> 
+                            <input type="text" placeholder="Pays" name="pays" id="PaysCommande" required> 
+    
+                            <b id="dateDeLivraison-text">Date de livraison souhaitée :</b> 
+                            <input type="date" name="datelivraison" id="dateDeLivraison-input" required>  
+                            <br>
+
+                            <b>Une question ou besoin d'un renseignement ? Demandez-nous !</b>
+                            <textarea type="text" placeholder="Ecrivez-nous" name="precision" id=precision></textarea>  
+                            <div id="section-bouton">
+                                <input class="bouton" type="reset" name="Remise à zero" ></input>
+                                <input class="bouton" type="submit" name="commander" onclick="validationCommande()"></input>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div id="recapiluatif-commande">
+                <p>Prix des articles : <span id="prix-article"></span> €</p>
+                <p class="affichage-livraison">Frais de livraison : <span id="prix-livraison"></span> €</p>
+                <p class="affichage-livraisonExpress">Supplément livraison expresse : <span id="prix-livraisonExpress"></span> €</p>
+                <p class="affichage-prixTotal">Prix total : <span id="prix-total"></span> €</p>
+                <input type="button" class="bouton" value="Commander" id="boutonCommander" onclick="commande()">
+            </div>
+        </div>
+    </body>
+</html>

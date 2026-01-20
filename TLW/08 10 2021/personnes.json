@@ -1,0 +1,19 @@
+[
+    {
+        "nom" : "Dupont",
+        "prenom" : "Jean",
+        "age" : 52
+    },
+
+    {
+        "nom" : "Durand",
+        "prenom" : "Georges",
+        "age" : 78
+    },
+
+    {
+        "nom" : "Martin",
+        "prenom" : "Bruno",
+        "age" : 35
+    }
+]

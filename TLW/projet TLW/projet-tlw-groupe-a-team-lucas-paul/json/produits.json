@@ -1,0 +1,218 @@
+[
+    {
+        "id": 1,
+        "name": "Lion",
+        "price": 15.23,
+        "image" : "../image/Lion.jpg",
+        "head":{
+            "x":200,
+            "y":50
+        },
+        "rightArm":{
+            "x":195,
+            "y":160
+        },
+        "leftArm":{
+            "x":250,
+            "y":160
+        }
+    },
+    {
+        "id": 2,
+        "name": "Canard",
+        "price": 11.63,
+        "image" : "../image/Canard.jpg",
+        "head":{
+            "x":80,
+            "y":-5
+        },
+        "rightArm":{
+            "x":10,
+            "y":150
+        },
+        "leftArm":{
+            "x":140,
+            "y":200
+        }
+    },
+    {
+        "id": 3,
+        "name": "Dauphin",
+        "price": 8.51,
+        "image" : "../image/Dauphin.jpg",
+        "head":{
+            "x":240,
+            "y":100
+        },
+        "rightArm":{
+            "x":175,
+            "y":160
+        },
+        "leftArm":{
+            "x":10,
+            "y":200
+        }
+    },
+    {
+        "id": 4,
+        "name": "Dragon",
+        "price": 13.55,
+        "image" : "../image/Dragon.jpg",
+        "head":{
+            "x":140,
+            "y":10
+        },
+        "rightArm":{
+            "x":120,
+            "y":130
+        },
+        "leftArm":{
+            "x":220,
+            "y":200
+        }
+    },
+    {
+        "id": 5,
+        "name": "Koala",
+        "price": 12.95,
+        "image" : "../image/Koala.png",
+        "head":{
+            "x":140,
+            "y":10
+        },
+        "rightArm":{
+            "x":120,
+            "y":220
+        },
+        "leftArm":{
+            "x":200,
+            "y":250
+        }
+    },
+    {
+        "id": 6,
+        "name": "Licorne",
+        "price": 8.08,
+        "image" : "../image/Licorne.webp",
+        "head":{
+            "x":100,
+            "y":20
+        },
+        "rightArm":{
+            "x":130,
+            "y":150
+        },
+        "leftArm":{
+            "x":230,
+            "y":180
+        }
+    },
+    {
+        "id": 7,
+        "name": "Ours",
+        "price": 11.93,
+        "image" : "../image/Ours.jpg",
+        "head":{
+            "x":80,
+            "y":0
+        },
+        "rightArm":{
+            "x":100,
+            "y":230
+        },
+        "leftArm":{
+            "x":170,
+            "y":230
+        }
+    },
+    {
+        "id": 8,
+        "name": "Poulpe",
+        "price": 20.6,
+        "image" : "../image/Poulpe.jpg",
+        "head":{
+            "x":140,
+            "y":30
+        },
+        "rightArm":{
+            "x":100,
+            "y":100
+        },
+        "leftArm":{
+            "x":200,
+            "y":150
+        }
+    },
+    {
+        "id": 9,
+        "name": "Serpent",
+        "price": 11.16,
+        "image" : "../image/Serpent.jpg",
+        "head":{
+            "x":270,
+            "y":150
+        },
+        "rightArm":{
+            "x":250,
+            "y":20
+        },
+        "leftArm":{
+            "x":0,
+            "y":50
+        }
+    },
+    {
+        "id": 10,
+        "name": "Singe",
+        "price": 9.60,
+        "image" : "../image/Singe.jpg",
+        "head":{
+            "x":150,
+            "y":40
+        },
+        "rightArm":{
+            "x":150,
+            "y":180
+        },
+        "leftArm":{
+            "x":200,
+            "y":200
+        }
+    },
+    {
+        "id": 11,
+        "name": "Totoro",
+        "price": 14.10,
+        "image" : "../image/Totoro.jpg",
+        "head":{
+            "x":125,
+            "y":60
+        },
+        "rightArm":{
+            "x":50,
+            "y":150
+        },
+        "leftArm":{
+            "x":250,
+            "y":150
+        }
+    },
+    {
+        "id": 12,
+        "name": "Zebre",
+        "price": 13.58,
+        "image" : "../image/Zebre.jpg",
+        "head":{
+            "x":140,
+            "y":70
+        },
+        "rightArm":{
+            "x":100,
+            "y":150
+        },
+        "leftArm":{
+            "x":200,
+            "y":200
+        }
+    }
+]

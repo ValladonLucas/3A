@@ -1,0 +1,49 @@
+<div class="firstLayer">
+    <div class="logoSearch">
+        <a href="index.html"><img src="../image/Logo_Marc_Dorcel_Toucan.png" id="logo"></img></a>
+        <form>
+            <input type="search" id="searchBarAcceuil" class="searchBar" name="sR" placeholder="Rechercher sur le site">
+            <input id="searchButtonBlock" type="button" onclick="searchBar($('#searchBarAcceuil').val())"></input>
+        </form>
+        <nav class="navBar">
+            <a href="Contacts.html">Contact</a>
+            <a id="connexionButton" class="Connexion"href="#">Connexion</a>
+            <a class="panierBouton" href="Panier.html">Panier</a>
+            <div id="indicator"></div>
+        </nav>
+    </div>
+</div>
+<div id="mySidenav" class="sideNav">
+    <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+    <a href="index.html">Acceuil</a>
+    <a class="panierBouton" href="Panier.html">Panier</a>
+    <a href="Contacts.html">Contact</a>
+</div>
+<div>
+    <span id="openButton" onclick="openNav()">&#9776;</span>
+</div>
+
+<div id="scrollUp">
+    <a href="#top"><img src="../image/double-up-arrow.png" alt="buttonTop"></a>
+</div> 
+
+<div id="myModal" class="modal">
+
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <div>
+        <h1>
+            Connexion
+        </h1>
+        <h4 id="invalidConnexion">
+
+        </h4>
+        <form id="loginForm">
+            <input id="Email" type="email" placeholder="Adresse Email" name="Email" required>
+            <input id="Password" type="password" placeholder="Mot de Passe" name="Password" required>
+            <button class="bouton" onClick="connexion()" type="button">S'identifier</button>
+        </form>
+    </div>
+    </div>
+</div>
+

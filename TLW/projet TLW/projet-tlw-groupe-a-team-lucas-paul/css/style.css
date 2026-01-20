@@ -1,0 +1,741 @@
+html
+{
+    scroll-behavior: smooth;
+}
+
+html, body
+{
+    height: 100%;
+}
+
+body
+{
+    background-color: #fff;
+    overflow: auto;
+}
+
+h1 {
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
+
+img {
+    cursor: pointer;
+}
+
+.trait {
+    margin-top: 50px;
+    margin-bottom: 40px;
+    border: 0px;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
+}
+    
+
+
+/*-------------------------------------------------------------------------------------------------------------*/
+/* Barre de navigation */
+
+header
+{
+    background-color: #000000;
+    border-color: #E08D67;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top:-25px;
+    margin-left: -22px;
+}
+
+.firstLayer
+{
+    display: flex;
+    flex-wrap: nowrap;
+    margin-top: 40px;
+    margin-bottom: 50px;
+    margin-left: 20px;
+}
+
+.logoSearch
+{   
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+}
+
+form
+{
+    display: grid;
+    grid-template-columns: 1fr 40px;
+    column-gap: 10px;
+    width: 100%;
+}
+
+.searchButton
+{
+    cursor: pointer;
+}   
+
+#searchButtonBlock 
+{   
+    height: 40px;
+    width: 40px;
+    background-color: white;
+    background-image: url("../image/searchIcon.png");
+    background-repeat: no-repeat;
+    background-position: 10px 10px;
+    background-size: 20px 20px;
+    border-radius: 2px;
+    border: none;
+    cursor: pointer;
+}
+
+#logo
+{
+    margin-right: 20px;
+    height: 65px;
+    width: 120px;
+}
+
+#searchBarAcceuil{
+    border: none;
+    width: 100%;
+    height: 40px;
+    border-radius: 10px;
+    padding-left: 5px;
+    margin-right: 10px;
+    font-size: 17px;
+    background-color: #fff;
+}
+
+
+nav
+{   
+    width: 700px;
+    display: table;
+    margin-top: 12px;
+    transform: translateY(-50%);
+}
+
+nav a
+{
+    position: relative;
+    display: table-cell;
+    width: 33.333%;
+    text-align: center;
+    color: hsl(318, 95%, 34%);
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    padding: 10px 20px;
+    transition: 0.2s ease color;
+}
+
+nav a:before, nav a:after
+{
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    transform: scale(0);
+    transition: 0.2s ease transform;
+}
+
+nav a:before
+{
+    top: 0;
+    left: 10px;
+    width: 6px;
+    height: 6px;
+}
+
+nav a:after
+{
+    top: 5px;
+    left: 18px;
+    width: 4px;
+    height: 4px
+}
+
+nav a:nth-child(1):before
+{
+    background-color: yellow;
+}
+
+nav a:nth-child(1):after
+{
+    background-color: red;
+}
+
+nav a:nth-child(2):before
+{
+    background-color: #00e2ff;
+}
+
+nav a:nth-child(2):after
+{
+    background-color: #89ff00;
+}
+
+nav a:nth-child(3):before
+{
+    background-color: purple;
+}
+
+nav a:nth-child(3):after
+{
+    background-color: palevioletred;
+}
+
+#indicator
+{
+    position: absolute;
+    left: 5%;
+    bottom: 0;
+    width: 30px;
+    height: 3px;
+    background-color: #fff;
+    border-radius: 5px;
+    transition: 0.2s ease left;
+}
+
+nav a:hover
+{
+    color: #fff;
+}
+
+nav a:hover:before, nav a:hover:after
+{
+    transform: scale(1);
+}
+
+nav a:nth-child(1):hover ~ #indicator
+{
+    background: linear-gradient(130deg, yellow, red);
+}
+
+nav a:nth-child(2):hover ~ #indicator
+{
+    left: 34%;
+    background: linear-gradient(130deg, #00e2ff, #89ff00);
+}
+
+nav a:nth-child(3):hover ~ #indicator
+{
+    left: 70%;
+    background: linear-gradient(130deg, purple, palevioletred);
+}
+
+
+
+
+/*-------------------------------------------------------------------------------------------------------------*/
+/* Sidebar */
+
+.sideNav 
+{
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: rgb(230, 219, 219);
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+}
+  
+.sideNav a 
+{
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    color: hsl(318, 95%, 34%);
+    display: block;
+    transition: 0.3s;
+}
+  
+.sideNav a:hover
+{
+    color: #fff;
+}
+  
+.sideNav .closebtn
+{
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;
+}
+
+#openButton
+{
+    font-size:30px;
+    cursor:pointer;
+    margin-left: 20px;
+    color: #fff;
+}
+
+body {
+    transition: margin-left .5s;
+  }
+  
+  @media screen and (max-height: 450px) {
+    .sidenav {padding-top: 15px;}
+    .sidenav a {font-size: 18px;}
+  }
+  
+
+
+
+/*-------------------------------------------------------------------------------------------------------------*/
+/* Bouton Top */
+
+#scrollUp
+{
+position: fixed;
+padding: 9px;
+border-radius: 50px;
+border-style: solid;
+border-width: 2px;
+border-color: black;
+bottom : 20px;
+right: 100px;
+display: none;
+}
+
+
+
+
+/*-------------------------------------------------------------------------------------------------------------*/
+/* Slideshow */
+
+
+.slideshow {
+    max-width: 1000px;
+    max-height: 1000px;
+    position: relative;
+    margin: auto;
+    color: white;
+}
+
+#Slide1 {
+    width: 800px;
+    height: 500px;
+    margin-left: 100px;
+}
+
+#Slide2 {
+    width: 400px;
+    height: 500px;
+    margin-left: 300px;
+}
+
+#Slide3 {
+    width: 800px;
+    height: 500px;
+    margin-left: 100px;
+}
+
+#Slide4 {
+    width: 800px;
+    height: 500px;
+    margin-left: 100px;
+}
+
+.mySlides {
+    display: none;
+}
+
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    margin-top: -22px;
+    padding: 16px;
+    color: white;
+    background-color: hsl(318, 95%, 34%);
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+}
+
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+
+.prev:hover, .next:hover {
+    background-color: rgba(0,0,0,0.8);
+}
+
+.Texte_Slides {
+    color: hsl(318, 95%, 34%);
+    font-size: 30px;
+    padding: 8px 12px;
+    position: sticky;
+    bottom: 8px;
+    width: 100%;
+    text-align: center;
+    text-shadow: black 0.1em 0.1em 0.2em;
+}
+
+.dot {
+    cursor: pointer;
+    height: 15px;
+    width: 15px;
+    margin: 0 2px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+    background-color: #717171;
+}
+
+/*-------------------------------------------------------------------------------------------------------------*/
+/*  */
+
+#product
+{
+    display: flex;
+}
+
+.peluche 
+{
+    size: 50px;
+    border-width: 5px;
+    color: black;
+    text-align: center;
+}
+
+#Filtres {
+    background-color: #f1e7ee;
+    margin-left: 25px;
+    margin-right: 25px;
+    border-radius: 15px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+}
+
+/*-------------------------------------------------------------------------------------------------------------*/
+/*  */
+
+/*-------------------------------------------------------------------------------------------------------------*/
+/* Formulaire de commande */
+
+div.formulaire2 {
+    padding: 30px;
+    width:100%;
+    margin: 0;
+    display: grid;
+}
+
+input[type=text], input[type=password], input[type=email] {
+    width: 100%;
+    height: 36px;
+    margin: 10px 0 10px 0;
+    display: inline-block;
+    border: 3px double black;
+    border-radius: 12px;
+    background:ghostwhite;
+}
+
+#precision {
+    width: 100%;
+    height: 150px;
+    margin: 10px 0 10px 0;
+    border-radius: 5px;
+    border:double black;
+    border-radius: 12px;
+    display: inline-block;
+    background:ghostwhite;
+}
+
+input[type=submit] {
+    background-color:hsl(318, 95%, 34%);
+    color:white;
+    height: 40px;
+    right:50%;
+    cursor: pointer;
+    border-radius: 12px;
+    border:none;
+    opacity: 0.9;
+}
+
+input[type=submit]:hover {
+    background-color:#6d0069 ;
+}
+/*-------------------------------------------------------------------------------------------------------------*/
+/*  */
+#loginForm
+{
+    display: flex;
+    flex-direction: column;
+}
+
+/*-------------------------------------------------------------------------------------------------------------*/
+/* Produits Accueil, Panier */
+
+.ProduitsAccueil, .ProduitPanier {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 70px;
+    column-gap: 60px;
+    margin: 35px;
+}
+
+.PeluchesAccueil, .PeluchesPanier {
+    border-style: solid;
+    border-width: 2px;
+    border-color: #d406b1;
+    padding: 10px;
+    transition: all 0.3s ease;
+    border-radius: 15px;
+}
+
+
+.PeluchesAccueil:hover, .PeluchesPanier:hover {
+    border-style: solid;
+    border-width: 2px;
+    border-color: black;
+}
+
+.peluche .VoirArticle {
+    background-color:hsl(318, 95%, 34%);
+    color:white;
+    height: 40px;
+    right:50%;
+    cursor: pointer;
+    border-radius: 12px;
+    border:none;
+    opacity: 0.9;
+    margin-bottom: 10px;
+    transition: all 0.3s ease;
+}
+
+.peluche .VoirArticle:hover {
+    background-color:#6d0069;
+    border-radius: 12px;
+}
+
+.bouton {
+    background-color:hsl(318, 95%, 34%);
+    color:white;
+    height: 40px;
+    right:50%;
+    cursor: pointer;
+    border-radius: 12px;
+    border:none;
+    opacity: 0.9;
+    margin-bottom: 10px;
+    transition: all 0.3s ease;
+}
+
+.bouton:hover {
+    background-color:#6d0069;
+    border-radius: 12px;
+}
+
+/*-------------------------------------------------------------------------------------------------------------*/
+
+/*-------------------------------------------------------------------------------------------------------------*/
+/* Footer */
+
+.footer-top-content {
+    background-color:rgb(230, 219, 219);
+    box-sizing: border-box;
+    margin: auto;
+    padding: 0;
+    width: 100%;
+}
+
+.infos-footer-top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    row-gap: 50px;
+    column-gap: 50px;
+    width: 100%;
+}
+ #livraison {
+     margin-left: 200px;
+     text-align: center;
+ }
+
+ #code-promo {
+     margin-right: 200px;
+     text-align: center;
+ }
+
+ .infos-footer-bottom {
+     background-color: black;
+     color: white;
+     padding-top: 20px;
+     padding-bottom: 50px;
+     text-align: center;
+ }
+
+ #InfosDownLink {
+    color:white;
+    text-decoration: none;
+}
+
+ #InfosDownLink:hover {
+     color: hsl(318, 95%, 34%);
+     cursor: pointer;
+ }
+
+
+
+ /*-------------------------------------------------------------------------------------------------------------*/
+
+ /*-------------------------------------------------------------------------------------------------------------*/
+/* Personnalisation */
+
+#PeluchesPersonnalisation {
+    display: flex;
+    flex-direction: row;
+    margin-top: 70px;
+}
+
+.personnalisationForm
+{
+    display: flex;
+    flex-direction: column;
+    margin-left: 50px;
+    justify-content: space-around;
+}
+
+.Accessoires {
+    margin-right: 50px;
+}
+
+#panierBouton {
+    margin-left: 890px;
+    margin-bottom: 15px;
+    margin-top: 20px;
+}
+
+#quantiteSelecteur{
+    margin-right: 700px;
+    margin-left: 700px;
+}
+
+ /*-------------------------------------------------------------------------------------------------------------*/
+/* Modal Login */
+
+
+.modal {
+  display: none; 
+  position: fixed; 
+  z-index: 1; 
+  left: 0;
+  top: 0;
+  width: 100%; 
+  height: 100%; 
+  overflow: auto; 
+  background-color: rgb(0,0,0); 
+  background-color: rgba(0,0,0,0.4); 
+}
+
+.modal-content 
+{
+  background-color: #fefefe;
+  margin: 15% auto;
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%; 
+}
+
+.close 
+{
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover, .close:focus 
+{
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+#invalidConnexion
+{
+    color: red;
+}
+
+
+ /*-------------------------------------------------------------------------------------------------------------*/
+/* Commande */
+
+#commande-container
+{
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+
+#adresseLivraison-select
+{
+    display: none;
+    border-radius: 8px;
+    text-align: center;
+    text-align-last: center;
+}
+
+.affichage-livraison, .affichage-livraisonExpress, .affichage-prixTotal
+{
+    display: none;
+}
+
+#section-bouton
+{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    column-gap: 5px;
+}
+
+#commandeBouton{
+    margin-left: 950px;
+    margin-bottom: 30px;
+    margin-top: 15px;
+}
+
+#boutonCommander
+{
+    display: none;
+}
+
+#recapiluatif-commande
+{
+    display: flex;  
+    flex-direction: row;
+    background-color: #f1e7ee;
+    margin-top: 200px;
+    margin-right: 200px;
+    margin-left: 200px;
+    margin-bottom: 700px;
+    padding: 20px;
+    flex-direction: column;
+    border-radius: 4px;
+}
+ /*-------------------------------------------------------------------------------------------------------------*/
+/* Contact */
+
+#Villeurbanne {
+    margin-top: 20px;
+    margin-left: 800px;
+}

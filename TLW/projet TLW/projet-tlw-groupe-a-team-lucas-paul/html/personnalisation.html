@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+    <html lang="fr">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>Toys !</title>
+        <link rel="stylesheet" href="../css/style.css">
+        <link rel="stylesheet" href="../css/normalize.css">
+        <link rel="icon" type="image/jpg" sizes="16x16" href="../image/logoAccueil.jpg">
+        <script src="../js/jQuerry.js"></script>    
+        <script src="../js/script.js"></script>
+        <script src="../js/produit.js"></script>
+        <script src="../js/peluche.js"></script>
+        <script src="../js/connexion.js"></script>
+        <script src="../js/personnalisation.js"></script>
+    </head>
+
+
+    <body>
+        <header>
+            <div class="navBarHolder">
+            
+            </div>
+        </header>
+
+        <div class="PeluchesPersonnalisation">
+            <h1 id="nomPersonnalisation"></h1>
+            <hr class="trait">
+
+            <div id="PeluchesPersonnalisation">
+                <canvas id="canvasPersonnalisation" height="400px" width="400px">
+                </canvas>
+            
+                <form class="personnalisationForm">
+                    <p>Chapeau</p> <input id="chapeauP" type="checkbox" name="accessoires" value="chapeau"> 
+                    <p>Epée</p> <input id="epeeP" type="checkbox" name="accessoires" value="epee"> 
+                    <p>Bouclier</p> <input id="bouclierP" type="checkbox" name="accessoires" value="bouclier">
+                    
+        
+                    <p>Choisissez une quantité :</p>
+                    <input id="quantiteSelecteur" type="number" name="quantite" min="1" value="1">
+        
+                </form> 
+            </div>
+
+            <div>               
+                <p>Prix : <span id="prixPersonnalisation"></span> €</p>
+                <button id="panierBouton" class="bouton" onClick="ajoutPanier()">Ajouter au Panier</button>
+            </div>
+        </div>
+
+
+        <footer>
+            <div class="FooterHolder">
+            </div>
+        </footer>
+
+    </body>
+
+
+</html>

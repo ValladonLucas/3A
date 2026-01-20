@@ -1,0 +1,50 @@
+[
+    {   
+        "email":"paulo.19@hotmail.fr",
+        "password":"lol",
+        "nom":"Aubry",
+        "prenom":"Paul",
+        "numero":"0695129420",
+        "adresse":
+        [
+            {
+                "id":"0",
+                "nom":"Appartement",
+                "adresse":"128 Boulevard du 11 Novembre 1918",
+                "complement":"Appartement 207",
+                "zipcode":"69100",
+                "ville":"Villeurbane",
+                "pays":"France"
+            },
+            {
+                "id":"1",
+                "nom":"Maison",
+                "adresse":"2b rue du Varet",
+                "complement":"",
+                "zipcode":"70200",
+                "ville":"Roye",
+                "pays":"France"
+            }
+        ]
+
+    },
+    {   
+        "email":"lucas.valladon@cpe.fr",
+        "password":"pelucheLover",
+        "nom":"Valladon",
+        "prenom":"Lucas",
+        "numero":"0607080910",
+        "adresse":
+        [
+            {
+                "id":"0",
+                "nom":"Maison",
+                "adresse":"1 Place de L'Ecole",
+                "complement":"Appartement 875",
+                "zipcode":"69007",
+                "ville":"Lyon",
+                "pays":"France"
+            }
+        ]
+    }
+]

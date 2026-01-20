@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+    <html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>Toys !</title>
+        <link rel="stylesheet" href="../css/style.css">
+        <link rel="stylesheet" href="../css/normalize.css">
+        <link rel="icon" type="image/jpg" sizes="16x16" href="../image/logoAccueil.jpg">
+        <script src="../js/jQuerry.js"></script>
+
+    </head>
+
+    <body>
+
+
+        <header>
+            <div class="navBarHolder">
+            </div>
+        </header>    
+    
+
+
+        <div class="slideshow">
+
+            <div class="mySlides">
+                <img id="Slide1" src="../image/Reine d'angleterre+licorne.jpg" alt="imgSlide">
+                <div class="Texte_Slides">L'angleterre nous adore !</div>
+            </div>
+
+            <div class="mySlides">
+                <img id="Slide2" src="../image/Donald Trump+Ours.webp" alt="imgSlide">
+                <div class="Texte_Slides">Donald Trump nous a validé !</div>
+            </div>
+
+            <div class="mySlides">
+                <img id="Slide3" src="../image/Tokyo+peluches.jpg" alt="imgSlide">
+                <div class="Texte_Slides">On est les plus mignons au Japon !</div>
+            </div>
+
+            <div class="mySlides">
+                <img id="Slide4" src="../image/Poutine+peluches.jpg" alt="imgSlide">
+                <div class="Texte_Slides">On reste chauds même dans le froid de la Sybérie !</div>
+            </div>
+
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </div>
+        <br>
+
+        <div style="text-align: center">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+            <span class="dot" onclick="currentSlide(4)"></span>
+        </div>
+
+    
+        <hr class="trait">
+
+        
+        <h1 id="titreProduitsAccueil">Nos produits</h1>
+
+        <br><br>
+
+
+        <div id="Filtres">
+
+            <h2>Filtrer par ordre de prix :</h2>
+
+            <button class="bouton" id="tri_dec" onclick="Trier(true)">Décroissant</button>
+            <button class="bouton" id="tri_croi" onclick="Trier()">Croissant</button>
+
+            <h2>Catégories :</h2>
+
+            <button class="bouton" id="animaux_mer" onclick="Filtre('Mer')">Animaux de la Mer</button>
+            <button class="bouton" id="animaux_foret" onclick="Filtre('Foret')">Animaux de la Foret</button>
+            <button class="bouton" id="animaux_savane" onclick="Filtre('Savane')">Animaux de la Savane</button>
+            <button class="bouton" id="animaux_fantastiques" onclick="Filtre('Fantastique')">Animaux Fantastiques</button>
+        
+        </div>  
+
+
+        <br><br>
+
+        <div class="ProduitsAccueil">
+        </div>
+
+
+        <template id="product">
+            <div class="PeluchesAccueil">
+                <img src="{{image}}" height="250px" width="250px" onclick="voirArticle({id})">
+                <hr class="trait">
+                <div class="peluche">
+                    <h3><b>{{produit}}</b></h3>
+                    <p>{{prix}} €</p>
+                    <button class="bouton" onclick="voirArticle({id})">Voir l'article</button>
+                </div>
+            </div>
+        </template>
+
+        <br><br><br><br>
+
+        <footer>
+            <div class="FooterHolder">
+            </div>
+        </footer>
+
+    </body>
+    <script src="../js/produit.js"></script>
+    <script src="../js/script.js"></script>
+    <script src="../js/connexion.js"></script>
+    <script src="../js/index.js"></script>
+</html>

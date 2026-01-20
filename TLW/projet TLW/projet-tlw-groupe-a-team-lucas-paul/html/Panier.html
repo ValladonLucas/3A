@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+    <html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>Toys !</title>
+        <link rel="stylesheet" href="../css/style.css">
+        <link rel="stylesheet" href="../css/normalize.css">
+        <link rel="icon" type="image/jpg" sizes="16x16" href="../image/logoAccueil.jpg">
+
+    </head>
+
+    <body>
+        <header>
+            <div class="navBarHolder">
+            </div>
+        </header>
+
+        <div>
+            <h1>Contenu du Panier</h1>
+            <hr class="trait">
+            <template id="basket">
+                <div class="Peluche">
+                    <div id="{order}" class="PeluchesPanier">
+                        <img src="{image}" height="250px" width="250px">
+                        <hr class="trait">
+                        <div class="peluche">
+                            <h3><b>{produit}</b></h3>
+                            <h4>{personnalisation}</h4>
+                            <h4>Quantité : {quantite}</h4>
+                            <button class="bouton" onclick="augmenterQuantite({order})">+</button>
+                            <button class="bouton" onclick="diminuerQuantite({order})">-</button>
+                            <p>{prix} €</p>
+                            <button class ="bouton" onclick="supprimerArticle({order})">Supprimer l'article</button>
+                        </div>
+                    </div>
+                </div>
+            </template>
+        </div>
+
+        <div class="ProduitPanier">
+
+        </div>
+        <h2 id="PanierVide"></h2>
+
+        <button class="bouton" id="commandeBouton" onclick="commander()"> Commander !</button>
+
+
+
+        <footer>
+            <div class="FooterHolder">
+            </div>
+        </footer>
+
+    </body>
+    <script src="../js/jQuerry.js"></script>
+    <script src="../js/script.js"></script>
+    <script src="../js/produit.js"></script>
+    <script src="../js/peluche.js"></script>
+    <script src="../js/connexion.js"></script>
+    <script src="../js/panier.js"></script>
+</html>
